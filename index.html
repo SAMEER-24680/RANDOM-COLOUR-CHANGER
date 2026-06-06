@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>RANDOM COLOUR CHANGER</title>
+        <style>
+            body {
+                text-align: center;
+                font-family: Arial, sans-serif;
+                margin-top: 150px;
+                transition: background-color 1s;
+            }
+            button {
+                padding: 15px 20px;
+                font-size: 20px;
+                cursor: pointer;
+            }
+        </style>   
+    </head>
+    <body>
+        <h2>RANDOM COLOUR GENERATER</h2>
+        <button onclick="changecolour()">CHANGE COLOUR</button>
+        <script>
+            function changecolour() {
+                let letters = "0123456789ABCDEF";
+                let colour = "#";
+                for(let i = 0; i < 6; i++) {
+                    colour += letters[Math.floor(Math.random() * 16)];
+                }
+                document.body.style.backgroundColor = colour;
+            }
+        </script>
+    </body>
+</html>
